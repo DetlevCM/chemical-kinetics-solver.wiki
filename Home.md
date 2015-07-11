@@ -16,11 +16,8 @@ The "initial.inp" file can use the following required key words:
 
 Optional key words include:
 
- `IRREV ! flag to make scheme irreversible, set automatically where necessary`
-
- `PrintReac ! prints reaction rates`
-
- `Threshold  1.0e-13`
-
- `RTOL 1.0e-7`
+    IRREV ! flag to make scheme irreversible, set automatically where necessary
+    PrintReac ! prints reaction rates
+    Threshold  1.0e-13
+    RTOL 1.0e-7
 

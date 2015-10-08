@@ -23,4 +23,4 @@ Optional key words include:
 
 
 As it was designed for liquid phase chemistry, the solver will employ and solve for a straightforward Arhenius expression. Pressure is not officially supported and only exists as an experimental module, third body reactions are not supported.
-The code has a number of keywords to extract data as it works, with varying impact on runtime.
+The code has a number of keywords to extract data as it works, with varying impact on runtime. An overview over possible keywords is included in the "Crib Sheet".

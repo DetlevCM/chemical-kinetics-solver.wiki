@@ -21,3 +21,6 @@ Optional key words include:
     Threshold  1.0e-13
     RTOL 1.0e-7
 
+
+As it was designed for liquid phase chemistry, the solver will employ and solve for a straightforward Arhenius expression. Pressure is not officially supported and only exists as an experimental module, third body reactions are not supported.
+The code has a number of keywords to extract data as it works, with varying impact on runtime.
